@@ -1,83 +1,155 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="nl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Running Coach</title>
+
+    <title>Running Performance</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
-        <h1>🏃 Running Coach</h1>
-        <p>Train slimmer. Loop sneller.</p>
-    </header>
+    <nav>
+        <div class="logo">RUN:X</div>
 
-    <main class="container">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
-        <section class="card">
-            <h2>🎯 Marathon Doel</h2>
+    <section id="hero">
 
-            <label>Gewenste marathontijd</label>
-            <input type="time" id="doeltijd" value="03:00">
+        <div class="overlay"></div>
 
-            <button onclick="berekenPace()">Bereken Pace</button>
+        <div class="hero-content">
+            <h1>PUSH BEYOND<br>YOUR LIMITS</h1>
 
-            <div id="resultaat"></div>
-        </section>
+            <p>
+                Built for runners who demand more.
+                Performance, innovation and determination
+                in every kilometer.
+            </p>
 
-        <section class="card">
-            <h2>📅 Marathon Countdown</h2>
-
-            <input type="date" id="marathonDatum">
-
-            <button onclick="berekenCountdown()">Bereken</button>
-
-            <div id="countdown"></div>
-        </section>
-
-        <section class="card">
-            <h2>📊 Weekoverzicht</h2>
-
-            <div class="stat-row">
-                <span>Totaal kilometers</span>
-                <strong id="totaleKm">0</strong>
-            </div>
-
-            <div class="stat-row">
-                <span>Aantal trainingen</span>
-                <strong id="aantalTrainingen">0</strong>
-            </div>
-        </section>
-
-        <section class="card">
-            <h2>➕ Training toevoegen</h2>
-
-            <input type="date" id="datum">
-
-            <select id="type">
-                <option>Duurloop</option>
-                <option>Tempo</option>
-                <option>Interval</option>
-                <option>Herstelloop</option>
-            </select>
-
-            <input type="number" id="afstand" placeholder="Afstand (km)">
-
-            <button onclick="voegTrainingToe()">
-                Opslaan
+            <button class="cta-btn">
+                DISCOVER THE COLLECTION
             </button>
-        </section>
+        </div>
 
-        <section class="card">
-            <h2>🏃 Trainingsschema</h2>
+    </section>
 
-            <div id="trainingLijst"></div>
-        </section>
+    <section id="collection">
 
-    </main>
+        <h2>Running Collection</h2>
+
+        <div class="products">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800" alt="">
+                <h3>Running Shirt</h3>
+                <p>Ultra-light performance fabric.</p>
+                <span>€49,95</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800" alt="">
+                <h3>Running Shorts</h3>
+                <p>Maximum freedom of movement.</p>
+                <span>€39,95</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="">
+                <h3>Running Jacket</h3>
+                <p>Built for all weather conditions.</p>
+                <span>€89,95</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="">
+                <h3>Accessories</h3>
+                <p>Complete your performance setup.</p>
+                <span>€24,95</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h2>Performance Philosophy</h2>
+
+        <p>
+            We believe greatness is built one step at a time.
+            Every workout, every kilometer and every challenge
+            shapes the athlete you become.
+        </p>
+
+    </section>
+
+    <section id="benefits">
+
+        <div class="benefit">
+            <h3>LIGHTWEIGHT</h3>
+            <p>Engineered materials.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>SPEED</h3>
+            <p>Designed for performance.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>ENDURANCE</h3>
+            <p>Ready for every challenge.</p>
+        </div>
+
+    </section>
+
+    <section id="calculator">
+
+        <h2>Marathon Goal Calculator</h2>
+
+        <input type="time" id="doeltijd" value="03:00">
+
+        <button onclick="berekenPace()">
+            CALCULATE
+        </button>
+
+        <div id="resultaat"></div>
+
+    </section>
+
+    <section id="newsletter">
+
+        <h2>Join The Community</h2>
+
+        <input type="email" placeholder="Your Email">
+
+        <button>
+            SUBSCRIBE
+        </button>
+
+    </section>
+
+    <footer id="contact">
+
+        <h3>RUN:X</h3>
+
+        <p>Instagram</p>
+        <p>Facebook</p>
+        <p>LinkedIn</p>
+
+    </footer>
 
     <script src="script.js"></script>
 
