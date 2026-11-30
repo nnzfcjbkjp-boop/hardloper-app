@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Running Performance</title>
+    <title>RUN:X Performance</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -20,134 +20,139 @@
 
         <ul>
             <li><a href="#hero">Home</a></li>
-            <li><a href="#collection">Collection</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#trainingen">Trainingen</a></li>
         </ul>
     </nav>
 
-    <section id="hero">
+    <header id="hero">
 
         <div class="overlay"></div>
 
         <div class="hero-content">
-            <h1>PUSH BEYOND<br>YOUR LIMITS</h1>
+            <h1>PUSH BEYOND YOUR LIMITS</h1>
 
             <p>
-                Built for runners who demand more.
-                Performance, innovation and determination
-                in every kilometer.
+                Plan je trainingen, bereken je marathonpace
+                en volg jouw prestaties.
             </p>
 
-            <button class="cta-btn">
-                DISCOVER THE COLLECTION
-            </button>
+            <a href="#dashboard" class="cta-btn">
+                START DASHBOARD
+            </a>
         </div>
 
-    </section>
+    </header>
 
-    <section id="collection">
+    <section id="dashboard">
 
-        <h2>Running Collection</h2>
+        <h2>Performance Dashboard</h2>
 
-        <div class="products">
+        <div class="stats-grid">
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800" alt="">
-                <h3>Running Shirt</h3>
-                <p>Ultra-light performance fabric.</p>
-                <span>€49,95</span>
+            <div class="stat-card">
+                <p>🎯 TARGET</p>
+                <h3>03:00:00</h3>
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800" alt="">
-                <h3>Running Shorts</h3>
-                <p>Maximum freedom of movement.</p>
-                <span>€39,95</span>
+            <div class="stat-card">
+                <p>📅 COUNTDOWN</p>
+                <h3 id="countdownCard">--</h3>
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="">
-                <h3>Running Jacket</h3>
-                <p>Built for all weather conditions.</p>
-                <span>€89,95</span>
+            <div class="stat-card">
+                <p>🏃 KM</p>
+                <h3 id="totaleKm">0</h3>
             </div>
 
-            <div class="product-card">
-                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="">
-                <h3>Accessories</h3>
-                <p>Complete your performance setup.</p>
-                <span>€24,95</span>
+            <div class="stat-card">
+                <p>🔥 TRAININGEN</p>
+                <h3 id="aantalTrainingen">0</h3>
             </div>
 
-        </div>
-
-    </section>
-
-    <section id="about">
-
-        <h2>Performance Philosophy</h2>
-
-        <p>
-            We believe greatness is built one step at a time.
-            Every workout, every kilometer and every challenge
-            shapes the athlete you become.
-        </p>
-
-    </section>
-
-    <section id="benefits">
-
-        <div class="benefit">
-            <h3>LIGHTWEIGHT</h3>
-            <p>Engineered materials.</p>
-        </div>
-
-        <div class="benefit">
-            <h3>SPEED</h3>
-            <p>Designed for performance.</p>
-        </div>
-
-        <div class="benefit">
-            <h3>ENDURANCE</h3>
-            <p>Ready for every challenge.</p>
         </div>
 
     </section>
 
     <section id="calculator">
 
-        <h2>Marathon Goal Calculator</h2>
+        <h2>Marathon Calculator</h2>
 
-        <input type="time" id="doeltijd" value="03:00">
+        <div class="card">
 
-        <button onclick="berekenPace()">
-            CALCULATE
-        </button>
+            <label>Gewenste marathontijd</label>
 
-        <div id="resultaat"></div>
+            <input
+                type="time"
+                id="doeltijd"
+                value="03:00">
+
+            <button onclick="berekenPace()">
+                BEREKEN PACE
+            </button>
+
+            <div id="resultaat"></div>
+
+        </div>
+
+        <div class="card">
+
+            <label>Marathondatum</label>
+
+            <input
+                type="date"
+                id="marathonDatum">
+
+            <button onclick="berekenCountdown()">
+                BEREKEN COUNTDOWN
+            </button>
+
+        </div>
 
     </section>
 
-    <section id="newsletter">
+    <section id="trainingen">
 
-        <h2>Join The Community</h2>
+        <h2>Training Planner</h2>
 
-        <input type="email" placeholder="Your Email">
+        <div class="card">
 
-        <button>
-            SUBSCRIBE
-        </button>
+            <input type="date" id="datum">
+
+            <select id="type">
+                <option>Duurloop</option>
+                <option>Interval</option>
+                <option>Tempo</option>
+                <option>Herstel</option>
+            </select>
+
+            <input
+                type="number"
+                id="afstand"
+                placeholder="Aantal km">
+
+            <button onclick="voegTrainingToe()">
+                TRAINING OPSLAAN
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Mijn Trainingen</h3>
+
+            <div id="trainingLijst"></div>
+
+        </div>
 
     </section>
 
-    <footer id="contact">
+    <footer>
 
         <h3>RUN:X</h3>
 
-        <p>Instagram</p>
-        <p>Facebook</p>
-        <p>LinkedIn</p>
+        <p>Performance. Discipline. Consistency.</p>
 
     </footer>
 
