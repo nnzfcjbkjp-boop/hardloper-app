@@ -8,9 +8,17 @@ function berekenPace(){
     const tijd =
     document.getElementById("doeltijd").value;
 
+    const afstand =
+    Number(
+        document.getElementById(
+            "afstandType"
+        ).value
+    );
+
     if(!tijd) return;
 
-    const delen = tijd.split(":");
+    const delen =
+    tijd.split(":");
 
     const uren =
     Number(delen[0]);
@@ -22,7 +30,7 @@ function berekenPace(){
     (uren * 60) + minuten;
 
     const pace =
-    totaalMinuten / 42.195;
+    totaalMinuten / afstand;
 
     const paceMin =
     Math.floor(pace);
@@ -31,6 +39,31 @@ function berekenPace(){
     Math.round(
         (pace - paceMin) * 60
     );
+
+    const snelheid =
+    afstand /
+    (totaalMinuten / 60);
+
+    document.getElementById(
+        "resultaat"
+    ).innerHTML = `
+
+        <h3>Target Performance</h3>
+
+        <p>
+            Pace:
+            ${paceMin}:${String(paceSec).padStart(2,"0")}
+            / km
+        </p>
+
+        <p>
+            Snelheid:
+            ${snelheid.toFixed(1)}
+            km/u
+        </p>
+
+    `;
+}
 
     const snelheid =
     42.195 /
