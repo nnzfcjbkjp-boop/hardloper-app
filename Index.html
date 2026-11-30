@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Coach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🏃 Running Coach</h1>
+        <p>Train slimmer. Loop sneller.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>🎯 Marathon Doel</h2>
+
+            <label>Gewenste marathontijd</label>
+            <input type="time" id="doeltijd" value="03:00">
+
+            <button onclick="berekenPace()">Bereken Pace</button>
+
+            <div id="resultaat"></div>
+        </section>
+
+        <section class="card">
+            <h2>📅 Marathon Countdown</h2>
+
+            <input type="date" id="marathonDatum">
+
+            <button onclick="berekenCountdown()">Bereken</button>
+
+            <div id="countdown"></div>
+        </section>
+
+        <section class="card">
+            <h2>📊 Weekoverzicht</h2>
+
+            <div class="stat-row">
+                <span>Totaal kilometers</span>
+                <strong id="totaleKm">0</strong>
+            </div>
+
+            <div class="stat-row">
+                <span>Aantal trainingen</span>
+                <strong id="aantalTrainingen">0</strong>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>➕ Training toevoegen</h2>
+
+            <input type="date" id="datum">
+
+            <select id="type">
+                <option>Duurloop</option>
+                <option>Tempo</option>
+                <option>Interval</option>
+                <option>Herstelloop</option>
+            </select>
+
+            <input type="number" id="afstand" placeholder="Afstand (km)">
+
+            <button onclick="voegTrainingToe()">
+                Opslaan
+            </button>
+        </section>
+
+        <section class="card">
+            <h2>🏃 Trainingsschema</h2>
+
+            <div id="trainingLijst"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

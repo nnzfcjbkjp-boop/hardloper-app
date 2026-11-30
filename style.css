@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background: #1e293b;
+    box-shadow: 0 3px 10px rgba(0,0,0,.3);
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 25px auto;
+    display: grid;
+    gap: 20px;
+    padding: 0 15px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #22c55e;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #22c55e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.training {
+    background: #334155;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+#resultaat,
+#countdown {
+    margin-top: 15px;
+    line-height: 1.8;
+}
