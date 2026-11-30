@@ -47,7 +47,6 @@ function berekenPace(){
     document.getElementById(
         "resultaat"
     ).innerHTML = `
-
         <h3>Target Performance</h3>
 
         <p>
@@ -61,19 +60,6 @@ function berekenPace(){
             ${snelheid.toFixed(1)}
             km/u
         </p>
-
-    `;
-}
-
-    const snelheid =
-    42.195 /
-    (totaalMinuten / 60);
-
-    document.getElementById("resultaat")
-    .innerHTML = `
-        <h3>Resultaat</h3>
-        <p>Pace: ${paceMin}:${String(paceSec).padStart(2,"0")} / km</p>
-        <p>Snelheid: ${snelheid.toFixed(1)} km/u</p>
     `;
 }
 
