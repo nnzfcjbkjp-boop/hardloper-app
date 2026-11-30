@@ -81,18 +81,27 @@
 
         <div class="card">
 
-            <label>Gewenste marathontijd</label>
+ <label>Afstand</label>
 
-            <input
-                type="time"
-                id="doeltijd"
-                value="03:00">
+<select id="afstandType">
+    <option value="42.195">Marathon (42.195 km)</option>
+    <option value="21.0975">Halve Marathon (21.1 km)</option>
+    <option value="10">10 Kilometer</option>
+    <option value="5">5 Kilometer</option>
+</select>
 
-            <button onclick="berekenPace()">
-                BEREKEN PACE
-            </button>
+<label>Gewenste eindtijd</label>
 
-            <div id="resultaat"></div>
+<input
+    type="time"
+    id="doeltijd"
+    value="03:00">
+
+<button onclick="berekenPace()">
+    BEREKEN PACE
+</button>
+
+<div id="resultaat"></div>
 
         </div>
 
